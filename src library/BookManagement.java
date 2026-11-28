@@ -1,3 +1,4 @@
-void main() {
+public classic void main() {
+
     
 }
